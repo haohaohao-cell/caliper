@@ -5,4 +5,11 @@
 out/
 __pycache__/
 *.pyc
-charts/*.preview.png
+
+# 图表/看板自查用的临时截图
+*.preview.png
+dashboard_shot.png
+
+# 这个目录里还放着别的项目，不属于 Caliper
+_pdfread/
+具身智能面试准备/
